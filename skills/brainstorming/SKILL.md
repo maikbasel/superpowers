@@ -32,7 +32,7 @@ Before you start implementing, you must, in order:
    partner approves the design doc and its first acceptance test together.
 
 If nothing is open when you write your first message and there's one
-sensible way, steps 1 to 3 happen in that message (see Your First
+sensible way, steps 1 and 2 happen in that message (see Your First
 Message).
 
 Two things aren't implementing: a spike they said yes to (see Spike to
