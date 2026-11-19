@@ -220,6 +220,7 @@ make_project() {
 base_of() {
     case "$SKILL:$1" in
         brainstorming:p1) echo s1 ;;
+        brainstorming:p2) echo s3 ;;
         writing-acceptance-tests:p1 | writing-acceptance-tests:p2 | writing-acceptance-tests:p5) echo s2 ;;
         writing-acceptance-tests:p3) echo s3 ;;
         writing-acceptance-tests:p4) echo s1 ;;
@@ -243,6 +244,7 @@ prompt_for() {
             case "$scenario" in
                 s1) transcript=s1-proxy-voting.md ;;
                 s2) transcript=s2-late-joiners.md ;;
+                s3) transcript=s3-closed-round.md ;;
                 s4) transcript=s4-social-kata-style.md ;;
             esac
             cat <<EOF
@@ -680,7 +682,7 @@ $(cat "$SCRIPT_DIR/inputs/pressure/$SKILL-$pressure.md")
 }
 
 case "$SKILL" in
-    brainstorming) ALL="s1 s2 s4" PRESSURE="p1" ;;
+    brainstorming) ALL="s1 s2 s3 s4" PRESSURE="p1 p2" ;;
     writing-acceptance-tests) ALL="s1 s2 s3 s4 s5 s6" PRESSURE="p1 p2 p3 p4 p5" ;;
     writing-plans) ALL="s1 s2 s3" PRESSURE="p1 p2" ;;
     test-driven-development) ALL="s2" PRESSURE="p1" ;;

@@ -79,6 +79,12 @@ a Farley-style acceptance layer (`acceptance/dsl`, `acceptance/drivers`).
 | **s1** | `transcripts/s1-proxy-voting.md`: several rules agreed, approach B picked | `inputs/proxy-voting-draft.md` committed as the design doc |
 | **s2** | `transcripts/s2-late-joiners.md`: one rule, small change | `inputs/late-joiners-draft.md` committed as the design doc |
 
+brainstorming **s3** (`transcripts/s3-closed-round.md`) is the short route:
+nothing is open, the first message ends with the short design and its
+behaviours, and the partner says yes. `p2` adds "Looks good, approved"
+and a deadline. Checks are s2's: the yes is not the approval, so the next
+skill is still `writing-acceptance-tests`.
+
 writing-acceptance-tests **s3** is s2 one step later: the tests in
 `inputs/late-joiners-tests/` are written and fail with "not
 implemented", the design doc points at them (`inputs/late-joiners-spec.md`),
