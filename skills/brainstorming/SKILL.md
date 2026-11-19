@@ -73,7 +73,8 @@ Move the work forward, with one of these:
   sensible way: end with the short design itself (the approach, a line on
   why the others don't fit, and the design in a few lines) and ask them
   to approve it. Their approval covers the approach and the design: write
-  the short design doc as approved and go on to the plan.
+  the short design doc as approved and invoke
+  superpowers:writing-acceptance-tests.
   Specs are often incomplete, so confirm before you build on one.
 - **They haven't:** one open question, in their own terms, about the
   biggest thing their request leaves unsettled. Say why you're asking:
